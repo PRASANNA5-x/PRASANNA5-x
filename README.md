@@ -1,4 +1,3 @@
-
 <h1 align="center">Hey 👋 I'm PRASANNA PATIL</h1>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
@@ -7,6 +6,64 @@
 
 - 💡 Computer Engineering student passionate about Software Development, Data Science, AI/ML, and Full-Stack Development. I enjoy building practical applications and AI-powered solutions while continuously learning new technologies. Actively participated in multiple hackathons, focusing on collaborative problem-solving, rapid prototyping, and real-world solutions.
 - 🌐 **Portfolio:** [prasannapatil.is-a.dev](https://prasannapatil.is-a.dev/)
+
+## 💼 Experience
+
+- **AI & Full Stack Development Intern — Edunet Foundation (AICTE & EY)** | Sep 2025 – Feb 2026
+  - Worked on full-stack development and AI-focused application development.
+  - Gained practical experience with modern development technologies and AI-assisted workflows.
+
+- **Frontend Developer Intern — PrepGrind**
+  - Worked on frontend development and responsive user interfaces.
+  - Developed reusable React.js components and improved user experience.
+
+## 🎓 Education
+
+- **B.E. Computer Engineering** — MVP’s KBT College of Engineering, Nashik | 2023–2027
+
+## 🚀 Featured Projects
+
+### 1. FOODTATVA — AI-Based Packaged Food Label Intelligence and Multi-Factor Health Risk Scoring System
+
+- Developing an AI-powered application that analyzes packaged food labels using smartphone images.
+- Uses OCR and NLP to extract ingredient information and identify potential health risks.
+- Includes an ingredient knowledge base, multi-factor health risk scoring, and explainable analysis.
+- **Tech Stack:** React Native, Expo, Node.js, Express.js, Python, FastAPI, OCR, NLP, PostgreSQL.
+- **Status:** Final-Year Computer Engineering Project.
+
+### 2. Mentor Connect
+
+- A mentorship and networking platform designed to connect students with industry professionals.
+- Includes mentor discovery, session scheduling, communities, courses, messaging, and AI-powered career guidance.
+- **Tech Stack:** React, TypeScript, Vite, Tailwind CSS, Node.js, Express.js, MongoDB, Google Gemini API.
+- **Repository:** [Mentor Connect](https://github.com/PRASANNA5-x/mentor-connect-version-F)
+
+### 3. TurfZone
+
+- A turf booking and management platform designed for players and turf owners.
+- Includes user registration, login, profile management, and role-based access.
+- **Tech Stack:** Python, Django, SQLite, HTML, JavaScript, Tailwind CSS.
+- **Repository:** [TurfZone](https://github.com/PRASANNA5-x/TurfZone)
+
+### 4. Nashik Explorer — NashikYatra
+
+- An AI-powered travel and pilgrimage platform focused on exploring Nashik.
+- Includes AI itinerary generation, place discovery, pandit booking, multilingual support, and real-time SOS/crowd alerts.
+- **Tech Stack:** React, Vite, Tailwind CSS, Node.js, Express.js, Python, FastAPI, Google Gemini, MongoDB, PostgreSQL, Socket.io.
+- **Repository:** [NashikYatra](https://github.com/PRASANNA5-x/nashikyatra)
+
+## 📂 Other Repositories
+
+- **[AI Dropout Shield](https://github.com/PRASANNA5-x/AIDropOutShield_SIH25102)** — AI-focused Smart India Hackathon project.
+- **[DSA Array — Striver](https://github.com/PRASANNA5-x/DSA-ARRAY-STRIVER)** — Data Structures and Algorithms practice.
+- **[STL C++](https://github.com/PRASANNA5-x/STL-C-)** — C++ Standard Template Library practice.
+- **[Mini Projects](https://github.com/PRASANNA5-x/MINI-PROJECTS-)** — Collection of development projects.
+- **[Local Industry Connect](https://github.com/PRASANNA5-x/Local-Industry-MentorConnect)** — Industry mentorship and networking project.
+
+## 🏅 Achievements & Activities
+
+- Actively participated in multiple hackathons, collaborating on practical, real-world problem-solving projects.
+- Participated in Smart India Hackathon-related activities and team projects.
 
 ## 📊 GitHub Stats & Trophies
 
@@ -18,7 +75,7 @@
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=prasanna5-x&theme=github-dark&mode=dark" alt="PRASANNA PATIL's GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=prasanna5-x&theme=onedark&no-frame=true&row=1&column=6" alt="PRASANNA PATIL's GitHub Trophies" />
 </p>
 
 <p align="center">
@@ -60,8 +117,15 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" />
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" />
-  <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" />
+</p>
+
+> ## AI & Data Science
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" alt="Matplotlib" width="48" height="48" style="margin: 4px;" />
 </p>
 
 > ## DevOps & Cloud
